@@ -44,4 +44,4 @@ Pamiętaj, że `database` musi być ustawione na `MYSQL` (jak pokazano to wyżej
 
 * `debug` Tą linijkę pozostaw na `false`.
 ***
-<b>To wszystko!</b> <i>Czy chcesz przejść do [konfiguracji cuboidów](https://github.com/grzegorz2047/OpenGuild2047/wiki/Cuboidy)?</i>
+<b>To wszystko!</b> <i>Czy chcesz przejść do konfiguracji [cuboidów](https://github.com/grzegorz2047/OpenGuild2047/wiki/Cuboidy)?</i>
