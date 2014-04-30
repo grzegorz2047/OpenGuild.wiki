@@ -1,1 +1,0 @@
-Welcome to the OpenGuild2047 wiki!
