@@ -43,3 +43,5 @@ Pamiętaj, że `database` musi być ustawione na `MYSQL` (jak pokazano to wyżej
 * `haslo` Hasło do tego konta do bazy danych. Jeżeli posiadasz serwer VPS typu "Hosting serwera Minecraft" hasło dostaniesz podczas zakupu usługi (najczęściej jest takie samo hasło jak to do Twojego konta na hostingu).
 
 * `debug` Tą linijkę pozostaw na `false`.
+***
+<b>To wszystko!</b> <i>Czy chcesz przejść do [konfiguracji cuboidów]() pluginu?</i>
