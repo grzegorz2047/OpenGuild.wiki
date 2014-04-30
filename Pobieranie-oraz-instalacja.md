@@ -2,4 +2,4 @@ Aby zainstalować plugin OpenGuild2047 potrzebujesz najnowszą wersję [NametagE
 
 Wklej oba pliki .jar do folderu `plugins` poprzez FTP, a następnie zrestartuj serwer.
 
-Czy chcesz przejść do [konfiguracji](https://github.com/grzegorz2047/OpenGuild2047/wiki/Konfiguracja) pluginu?
+<i>Czy chcesz przejść do [konfiguracji](https://github.com/grzegorz2047/OpenGuild2047/wiki/Konfiguracja) pluginu?</i>
