@@ -1,0 +1,1 @@
+<b>To wszystko!</b> <i>Czy chcesz przejść do konfiguracji [cuboidów](https://github.com/grzegorz2047/OpenGuild2047/wiki/Cuboidy)?</i>
