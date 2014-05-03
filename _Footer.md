@@ -1,1 +1,1 @@
-<b>Masz jakieś pytania? Czegoś nie rozumiesz</b> <i>Zajrzyj do zakładki [issues](https://github.com/grzegorz2047/OpenGuild2047/issues)!</i>
+<b>Masz jakieś pytania lub Czegoś nie rozumiesz?</b> <i>Zajrzyj do zakładki [issues](https://github.com/grzegorz2047/OpenGuild2047/issues)!</i>
