@@ -14,11 +14,11 @@ W configu za bazę odpowiedzialne są (linijki 40 - 41):
 oraz (linijki 48 - 57)
 > \# Twoj adres bazy danych
 
-> adres: test.pl
+> address: test.pl
 
 > \# Twoja nazwa bazy danych
 
-> baza-danych: openguild
+> database: openguild
 
 > \# Twoj login do bazy danych
 
@@ -26,7 +26,7 @@ oraz (linijki 48 - 57)
 
 > \# Twoje haslo do bazy danych
 
-> haslo: passy321
+> password: passy321
 
 > \# Informowanie w konsoli serwera o wszystkich komendach do bazy MySQL
 
