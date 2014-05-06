@@ -15,5 +15,7 @@ Oprócz powyższych zmian wprowadzono także:
 * Własne tagi! Nie korzystamy już z NametagEdit!
 * Usprawnienia oraz poprawki.
 
+Zobacz [wideo na temat aktualizacji](http://www.youtube.com/watch?v=weYESWuhy5g).
+
 ***
 ### **[Pobierz OpenGuild2047 v0.3](https://github.com/grzegorz2047/OpenGuild2047/releases/tag/0.3)**
