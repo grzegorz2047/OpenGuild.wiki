@@ -9,5 +9,10 @@ Za moduł odpowiadają linijki od 27 do 30.
 * `kick-message` Wiadomość wyświetlana graczowi tuż po jego śmierci na tzw. "kick-screen". Ustaw wiadomość wyświetlaną graczowi, możesz używać kolorów poprzedzonych znakiem `&`. W tej wiadomości dostępna jest jedna zmienna - `%TIME` - czas pokazany w formacie `dzień-miesiąc-rok godzina:minuta`.
 * `login-message` Wiadomość wyświetlana graczowi podczas próby zalogowania podczas jego śmierci (bana). Ustaw wiadomość wyświetlaną graczowi, możesz używać kolorów poprzedzonych znakiem `&`. W tej wiadomości dostępna jest jedna zmienna - `%TIME` - czas pokazany w formacie `dzień-miesiąc-rok godzina:minuta`.
 
+### Uprawnienia oraz komendy
+Moduł ten posiada uprawnienia oraz komendy. Pamiętaj! Dobrze rozpisane uprawnienia - dobry serwer!
+* `openguild.hardcore.bypass` Ignorowanie bana. Gracz (w zasadzie admin/mod) ma możliwość wejścia na serwer nawet gdy ma bana za śmierć!
+* `openguild.hardcore.unban` Dostęp do komendy `/gildia unban <gracz>` (w skrócie `/g ub <gracz>`). Komenda ta umożliwia odbanowanie gracza ze śmierci. Możliwość podpięcia pod na przykład ItemShop :)
+
 ***
 <b>To wszystko!</b> <i>Czy chcesz przejść do [listy modułów](https://github.com/grzegorz2047/OpenGuild2047/wiki/Konfiguracja#modu%C5%82y)?</i>
