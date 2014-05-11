@@ -9,4 +9,4 @@ Za moduł odpowiadają linijki od 11 do 14.
 
 **File wideo na temat zakładania regionu modułu Spawn już wkrótce!**
 ***
-<b>To wszystko!</b> <i>Czy chcesz przejść do modułu Hardcore?</i>
+<b>To wszystko!</b> <i>Czy chcesz przejść do [listy modułów](https://github.com/grzegorz2047/OpenGuild2047/wiki/Konfiguracja#modu%C5%82y)?</i>
