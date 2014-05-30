@@ -1,4 +1,4 @@
-Aby zainstalować plugin OpenGuild2047 potrzebujesz najnowszą wersję [OpenGuild](https://github.com/grzegorz2047/OpenGuild2047/releases). Pamiętaj, że używasz <b>Bukkit 1.7.5-R0.1-SNAPSHOT</b> lub nowszy!
+Aby zainstalować plugin OpenGuild2047 potrzebujesz najnowszą wersję [OpenGuild](https://github.com/grzegorz2047/OpenGuild2047/releases). Pamiętaj, że używasz <b>Spigot 1.7.9-R0.1-SNAPSHOT</b> lub nowszy!
 
 Wklej plik .jar do folderu `plugins` poprzez FTP, a następnie zrestartuj serwer.
 
