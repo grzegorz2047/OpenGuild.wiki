@@ -4,9 +4,13 @@ __Podstawy__
   * [Baza danych - MySQL](https://github.com/grzegorz2047/OpenGuild2047/wiki/Pod%C5%82%C4%85czanie-bazy-danych-MySQL)
   * [Cuboidy](https://github.com/grzegorz2047/OpenGuild2047/wiki/Cuboidy)
 
+***
+
 __Moduły__
 * [Hardcore](https://github.com/grzegorz2047/OpenGuild2047/wiki/Modu%C5%82-Hardcore) _(wbudowany)_
 * [Spawn](https://github.com/grzegorz2047/OpenGuild2047/wiki/Modu%C5%82-Spawn) _(wbudowany)_
+
+***
 
 __Współdziałanie__
 * Skript
