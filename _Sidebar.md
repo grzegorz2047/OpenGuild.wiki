@@ -13,4 +13,4 @@ __Moduły__
 ***
 
 __Współdziałanie__
-* Skript
+* [Skript](https://github.com/grzegorz2047/OpenGuild2047/wiki/Skript-hook)
