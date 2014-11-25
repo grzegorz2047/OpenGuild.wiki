@@ -1,3 +1,5 @@
+### Spis treści wiki OpenGuild2047
+
 __Podstawy__
 * [Instalacja](https://github.com/grzegorz2047/OpenGuild2047/wiki/Pobieranie-oraz-instalacja)
 * [Konfiguracja](https://github.com/grzegorz2047/OpenGuild2047/wiki/Konfiguracja)
