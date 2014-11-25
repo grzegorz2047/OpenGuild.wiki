@@ -11,6 +11,16 @@ __Moduły__
 * [Spawn](https://github.com/grzegorz2047/OpenGuild2047/wiki/Modu%C5%82-Spawn) _(wbudowany)_
 
 ***
-
 __Współdziałanie__
 * [Skript](https://github.com/grzegorz2047/OpenGuild2047/wiki/Skript-hook)
+
+***
+
+__Poradniki__
+* _(Obecnie brak)_
+
+***
+
+__Inne__
+* [Serwer Minecraft](https://github.com/grzegorz2047/OpenGuild2047/wiki/Serwer-testowy)
+* [Serwer TeamSpeak 3]()
