@@ -9,6 +9,7 @@ __Szybka nawigacja__
 * [Serwer Minecraft](https://github.com/grzegorz2047/OpenGuild2047/wiki/Serwer-testowy)
 * [Serwer TeamSpeak 3](ts3server://ts.kraft.czest.pl?port=9987)
 * [Historia wersji](https://github.com/grzegorz2047/OpenGuild2047/wiki#historia-wersji)
+
 ***
 
 __Podstawy__
