@@ -1,4 +1,5 @@
-### Spis treści wiki OpenGuild
+### Spis treści wiki
+
 
 __Podstawy__
 * [Instalacja](https://github.com/grzegorz2047/OpenGuild2047/wiki/Pobieranie-oraz-instalacja)
