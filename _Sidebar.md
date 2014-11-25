@@ -1,8 +1,14 @@
 ### Spis treści wiki
+
+***
+
+__Szybka nawigacja__
+* [Bukkit Dev](http://dev.bukkit.org/bukkit-plugins/openguild/)
+* [MCStats](http://mcstats.org/plugin/OpenGuild2047)
 * [Ranking WWW](https://github.com/SlimaKCoder/projectQ)
 * [Serwer Minecraft](https://github.com/grzegorz2047/OpenGuild2047/wiki/Serwer-testowy)
 * [Serwer TeamSpeak 3](ts3server://ts.kraft.czest.pl?port=9987)
-
+* [Historia wersji](https://github.com/grzegorz2047/OpenGuild2047/wiki#historia-wersji)
 ***
 
 __Podstawy__
