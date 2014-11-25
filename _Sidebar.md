@@ -22,5 +22,6 @@ __Poradniki__
 ***
 
 __Inne__
+* [Ranking WWW](https://github.com/SlimaKCoder/projectQ)
 * [Serwer Minecraft](https://github.com/grzegorz2047/OpenGuild2047/wiki/Serwer-testowy)
-* [Serwer TeamSpeak 3]()
+* [Serwer TeamSpeak 3](ts3server://ts.kraft.czest.pl?port=9987)
