@@ -7,30 +7,26 @@ Przed przystąpieniem do podłączania musisz posiadać bazę danych [MySQL](htt
 ### Konfiguracja bazy w pliku konfiguracyjnym
 Jeżeli już posiadasz bazę danych MySQL czas pobrać plik konfiguracyjny pluginu poprzez FTP (lub SFTP przy SSH).
 W configu za bazę odpowiedzialne są (linijki 40 - 41):
-> \# Ustaw styl zapisywania danych; dostepne opcje to MYSQL oraz FILE
 
-> database: MYSQL
+```yaml
+Ustaw styl zapisywania danych; dostepne opcje to MYSQL oraz FILE
+database: MYSQL
+```
 
 oraz (linijki 48 - 57)
-> \# Twoj adres bazy danych
 
-> address: test.pl
-
-> \# Twoja nazwa bazy danych
-
-> database: openguild
-
-> \# Twoj login do bazy danych
-
-> login: user
-
-> \# Twoje haslo do bazy danych
-
-> password: passy321
-
-> \# Informowanie w konsoli serwera o wszystkich komendach do bazy MySQL
-
-> debug: false
+```yaml
+# Twoj adres bazy danych
+address: test.pl
+# Twoja nazwa bazy danych
+database: openguild
+# Twoj login do bazy danych
+login: user
+# Twoje haslo do bazy danych
+password: passy321
+# Informowanie w konsoli serwera o wszystkich komendach do bazy MySQL
+debug: false
+```
 
 Pamiętaj, że `database` musi być ustawione na `MYSQL` (jak pokazano to wyżej oraz jest to domyślne).
 
