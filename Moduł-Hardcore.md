@@ -12,7 +12,7 @@ Za moduł odpowiadają linijki od 27 do 30.
 ### Uprawnienia oraz komendy
 Moduł ten posiada uprawnienia oraz komendy. Pamiętaj! Dobrze rozpisane uprawnienia - dobry serwer!
 * `openguild.hardcore.bypass` Ignorowanie bana. Gracz (w zasadzie admin/mod) ma możliwość wejścia na serwer nawet gdy ma bana za śmierć!
-* `openguild.hardcore.unban` Dostęp do komendy `/gildia unban <gracz>` (w skrócie `/g ub <gracz>`). Komenda ta umożliwia odbanowanie gracza ze śmierci. Możliwość podpięcia pod na przykład ItemShop :)
+* `openguild.coomand.hardcore.unban` Dostęp do komendy `/g unbanplayer <gracz>`. Komenda ta umożliwia odbanowanie gracza ze śmierci. Możliwość podpięcia pod na przykład ItemShop :)
 
 ***
 <b>To wszystko!</b> <i>Czy chcesz przejść do [listy modułów](https://github.com/grzegorz2047/OpenGuild2047/wiki/Konfiguracja#modu%C5%82y)?</i>
